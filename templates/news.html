@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}News{% endblock %}
+{% block content %}
+<h1>News</h1>
+<p>Select a category:</p>
+<ul>
+  <li><a href="{{ url_for('news_international') }}">International</a></li>
+  <li><a href="{{ url_for('news_national') }}">National</a></li>
+  <li><a href="{{ url_for('news_local') }}">Local</a></li>
+</ul>
+{% endblock %}

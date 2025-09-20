@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{% block title %}Flask App{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    nav a { margin: 0 10px; text-decoration: none; color: darkblue; }
+    nav a:hover { text-decoration: underline; }
+    .content { margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="{{ url_for('home') }}">Main</a> |
+    <a href="{{ url_for('news') }}">News</a> |
+    <a href="{{ url_for('instructions') }}">Instructions</a> |
+    <a href="{{ url_for('precautions') }}">Precautions</a> |
+    <a href="{{ url_for('cybercrimes') }}">Cyber Crimes</a>
+  </nav>
+  <hr>
+  <div class="content">
+    {% block content %}{% endblock %}
+  </div>
+</body>
+</html>
